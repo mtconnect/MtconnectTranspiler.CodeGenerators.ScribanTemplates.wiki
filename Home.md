@@ -1,24 +1,18 @@
-Welcome to the MtconnectTranspiler.CodeGenerators.ScribanTemplates wiki!
+# MtconnectTranspiler.CodeGenerators.ScribanTemplates
 
-# Dependency Injection
-```c#
-namespace SomeNamespace.EmbeddedTemplates {
-public void ConfigureServices(IServiceCollection services)
-{
-    services.AddScribanServices(builder =>
-    {
-        builder
-            // Use the local "/Templates" directory to store ".scriban" files
-            .UseTemplatesPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Templates"))
-            // If using embedded resources to store ".scriban" files, then provide the assembly
-            .UseResourceAssembly(typeof(SomeType).Assembly, "SomeNamespace.EmbeddedTemplates")
-            // Configure a Scriban ScriptObject capable of interpreting SysML comment contents into other formats.
-            .AddMarkdownInterpreter("csharp_docs", new VisualStudioSummaryInterpreter())
-            // Configure a Scriban ScriptObject capable of formatting strings into code safe formats.
-            .AddCodeFormatter("csharp_formatter", new CSharpCodeFormatter());
-    });
+The `MtconnectTranspiler.CodeGenerators.ScribanTemplates` project is a powerful template generation system built on top of Scriban. It provides customizable template loaders, code formatters, and markdown interpreters for generating code and documentation.
 
-    // Additional services
-}
-}
-```
+## Key Features
+- **Flexible Template Loading**: Load templates from files or embedded resources.
+- **Customizable Interpreters**: Convert markdown-like content into different formats.
+- **Code Formatters**: Ensure consistent code formatting across different languages.
+- **Seamless Integration**: Designed to work smoothly with Dependency Injection.
+
+## Getting Started
+To get started, follow the [Installation Guide](https://github.com/yourrepo/wiki/Installation) and explore the available features in the [Usage Guide](https://github.com/yourrepo/wiki/Usage-Guide).
+
+## Documentation Overview
+- [Installation](https://github.com/yourrepo/wiki/Installation)
+- [Usage Guide](https://github.com/yourrepo/wiki/Usage-Guide)
+- [API Reference](https://github.com/yourrepo/wiki/API-Reference)
+- [Examples](https://github.com/yourrepo/wiki/Examples)
