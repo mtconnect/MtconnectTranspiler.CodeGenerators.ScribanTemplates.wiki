@@ -15,7 +15,7 @@ To use `MtconnectTranspiler.CodeGenerators.ScribanTemplates` in your project, fo
 Alternatively, you can install the package via the NuGet CLI:
 ```sh
 dotnet add package MtconnectTranspiler.CodeGenerators.ScribanTemplates
-
+```
 ## Adding Services to Dependency Injection
 In your `Startup.cs` or `Program.cs`, add the Scriban services:
 ```c#
